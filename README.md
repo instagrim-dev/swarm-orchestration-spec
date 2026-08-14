@@ -6,6 +6,8 @@ A technical specification for environment-mediated and adaptive multi-agent orch
 **First published:** 2025-03-15.  
 **Last updated:** 2026-05-24.
 
+**Publication governance:** Releases and any visibility change follow the target-bound evidence and approval contract in [PUBLICATION-GOVERNANCE.md](PUBLICATION-GOVERNANCE.md).
+
 ## Relationship to Agent Coordination Substrate
 
 This spec defines **orchestration patterns** — how multiple agents coordinate topology, task selection, convergence, and human interface. It is deliberately pattern-level and stack-agnostic.

@@ -15,6 +15,10 @@ node_modules/
 # Local spec build outputs (CI generates these)
 spec-permaweb-bundle.md
 spec-archive.zip
+spec-source-manifest.txt
+spec-integrity.json
+SHA256SUMS
+distribution-status.md
 
 # Misc
 *.log
