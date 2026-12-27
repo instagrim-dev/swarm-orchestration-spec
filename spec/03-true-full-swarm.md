@@ -73,6 +73,8 @@ ChooseWork(view) scores candidate zones by weighted sum; return best or probabil
 
 When is the swarm done? The system loop uses two predicates over the environment; both are implementation-defined but should be observable so that "done" is testable.
 
+Implementations that claim the optional [Verified Continuity profile](06-failure-and-recovery.md#optional-profile-verified-continuity) distinguish a stop signal or candidate from independent acceptance of the actual result and authoritative settlement. The predicates below still govern the swarm loop.
+
 ### GoalSatisfied(goal)
 
 The meaning of **GoalSatisfied(goal)** is a predicate over the environment and the goal. Implementations may define it in terms of one or more of:
