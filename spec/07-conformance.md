@@ -52,6 +52,8 @@ The following are not required for conformance. Implementations may implement an
 - **Normative signal kinds / genome fields** ([05-signals-and-vocabulary](05-signals-and-vocabulary.md)); extensions are allowed per §05.
 - **Substrate conformance** — Passing the Agent Coordination Substrate conformance runner for formal primitive validation.
 
+- **Verified Continuity profile** — Optional, separate qualification for cold continuation, reconciled effects, observable steering and independently verified outcomes ([§06](06-failure-and-recovery.md#optional-profile-verified-continuity)). This does not alter the minimum for v1.1 conformance.
+
 ## Conformance clause
 
 Implementations may claim **Swarm Orchestration Spec 1.x compliant** if they implement the required surface above and document any extensions or restrictions (e.g. custom signal kinds, genome fields, or omitted optional surfaces). Claims should cite the spec version (e.g. 1.1).
