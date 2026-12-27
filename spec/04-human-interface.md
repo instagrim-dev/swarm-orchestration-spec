@@ -34,6 +34,8 @@ No task list; no "agent 1 do X, agent 2 do Y."
 - **Constraint change** — Update goal/scope/constraints; re-seed or restart.
 - **Accept / reject outcome** — Review diff or summary; accept or reject. Reject → re-run with different intent or add nudge. When the swarm stops with partial work done, see **06-failure-and-recovery** for representing outcome (env snapshot + goal status) so the human can accept, reject, or re-seed.
 
+When claiming [Verified Continuity](06-failure-and-recovery.md#optional-profile-verified-continuity), expose received guidance separately from the first authorized action it affects. An operator can steer within the current objective; changing the objective or authority requires explicit revision or authorization.
+
 ## Mental model
 
 - "I set the field; the swarm moves in it."
